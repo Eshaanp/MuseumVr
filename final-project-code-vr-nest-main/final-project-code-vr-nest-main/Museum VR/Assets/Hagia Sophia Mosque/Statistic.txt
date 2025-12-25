@@ -1,0 +1,12 @@
+Model Name: Turkey - Hagia Sophia
+Category: Buildings
+Triangles: 15,000 Tris - Low poly 
+Maps: x1 Atlas
+      x3 Texture
+      x1 Prefab 
+      UV Mapped
+Texture Resolution: 2048x2048
+Models Formats - FBX , OBJ , STL
+Size - 7,7 MB
+Texture Format: PNG
+
